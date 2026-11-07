@@ -4,8 +4,7 @@
 > Built with a production-grade pipeline: data quality gates, feature engineering,
 > model comparison, hyperparameter tuning, and an interactive Streamlit dashboard.
 
-**🚀 Live Demo:** [telco-churn-utkarsh.streamlit.app](https://telco-churn-utkarsh.streamlit.app)
-**📁 GitHub:** https://github.com/UtkarshRai-ds/telco-churn-prediction
+**🚀 Live:** [telco-churn-utkarsh.streamlit.app](https://telco-churn-utkarsh.streamlit.app)
 
 ---
 
