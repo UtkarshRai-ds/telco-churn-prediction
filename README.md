@@ -1,14 +1,14 @@
-# 🔄 Telco Customer Churn Prediction
+# Telco Customer Churn Prediction
 
 > End-to-end machine learning project predicting customer churn for a telecom company.
 > Built with a production-grade pipeline: data quality gates, feature engineering,
 > model comparison, hyperparameter tuning, and an interactive Streamlit dashboard.
 
-**🚀 Live:** [telco-churn-utkarsh.streamlit.app](https://telco-churn-utkarsh.streamlit.app)
+**Live:** [telco-churn-utkarsh.streamlit.app](https://telco-churn-utkarsh.streamlit.app)
 
 ---
 
-## 📋 Project Overview
+## Project Overview
 
 | | |
 |---|---|
@@ -23,7 +23,7 @@ Targeting only the **High + Medium risk tiers (51% of customer base) captures 87
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 Raw Data (CSV)
@@ -75,7 +75,7 @@ Raw Data (CSV)
 
 ---
 
-## 📊 Results
+## Results
 
 ### Model Comparison (all models trained on same engineered feature matrix)
 
@@ -101,7 +101,7 @@ After equalizing preprocessing across all four models, **AUC converges to ~0.83 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Tool | Purpose |
 |---|---|
@@ -120,7 +120,7 @@ After equalizing preprocessing across all four models, **AUC converges to ~0.83 
 
 ---
 
-## ⚙️ Setup & Installation
+## Setup & Installation
 
 ### Prerequisites
 - Python 3.12
@@ -179,7 +179,7 @@ pytest tests/ -v
 
 ---
 
-## 🔬 Feature Engineering
+## Feature Engineering
 
 14 features engineered across 3 categories:
 
@@ -202,7 +202,7 @@ pytest tests/ -v
 
 ---
 
-## 💡 Key Decisions & Lessons
+## Key Decisions & Lessons
 
 - **Chose Recall over Accuracy as the primary metric** — with 26% churn rate, a model that predicts "no churn" for everyone gets 74% accuracy. Recall is the metric that matters for retention teams.
 
@@ -216,7 +216,7 @@ pytest tests/ -v
 
 ---
 
-## 🔭 Future Work
+## Future Work
 
 - **Threshold tuning** — optimize the decision threshold beyond the
   default 0.5 to reflect the actual business cost of missing a churner
@@ -236,7 +236,7 @@ pytest tests/ -v
 
 ---
 
-## 📁 File Structure
+## File Structure
 
 ```
 telco-churn-prediction/
