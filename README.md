@@ -19,7 +19,7 @@
 | **Key Design Decision** | Optimized for **Recall (0.80)** over Accuracy — missing a churner costs more than a false alarm |
 
 ### Business Impact
-Targeting only the **High + Medium risk tiers (51% of customer base) captures 87% of all churners** i.e.:- the efficiency win that makes retention budgets go further.
+Targeting only the **High + Medium risk tiers (51% of customer base) captures 87% of all churners** i.e.:- the efficiency win that makes retention budgets go further...
 
 ---
 
